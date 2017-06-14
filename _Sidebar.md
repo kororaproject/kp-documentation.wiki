@@ -8,7 +8,7 @@
 + [Updating Korora](https://github.com/kororaproject/kp-documentation/wiki/Updating-Korora)
   + [Keeping Current Package Versions](https://github.com/kororaproject/kp-documentation/wiki/Keeping-Current-Package-Versions)
   + [Updating Via Command Line](https://github.com/kororaproject/kp-documentation/wiki/Updating-Via-command-Line)
-  + [Updating With Yumex](https://github.com/kororaproject/kp-documentation/wiki/Udating-With-Yumex)
+  + [Updating With Yumex](https://github.com/kororaproject/kp-documentation/wiki/Updating-With-Yumex)
 + [Upgrading Korora](https://github.com/kororaproject/kp-documentation/wiki/Upgrading-Korora)
     + [Upgrading - Known Issues](https://github.com/kororaproject/kp-documentation/wiki/Upgrading-Known-Issues)
 + [Using Korora](https://github.com/kororaproject/kp-documentation/wiki/Using-Korora)
