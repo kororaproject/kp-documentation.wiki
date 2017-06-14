@@ -6,7 +6,7 @@
 + [Installing Korora](https://github.com/kororaproject/kp-documentation/wiki/Installing-Korora)
   + [Installing Korora - Video Guide](https://github.com/kororaproject/kp-documentation/wiki/Korora-Install-How-To)
 + [Updating Korora](https://github.com/kororaproject/kp-documentation/wiki/Updating-Korora)
-  + [Keeping Current Package Versions](https://github.com/kororaproject/kp-documentation/wiki/Keeping-Current-Package-Version)
+  + [Keeping Current Package Versions](https://github.com/kororaproject/kp-documentation/wiki/Keeping-Current-Package-Versions)
   + [Updating Via Command Line](https://github.com/kororaproject/kp-documentation/wiki/Updating-Via-command-Line)
   + [Updating With Yumex](https://github.com/kororaproject/kp-documentation/wiki/Udating-With-Yumex)
 + [Upgrading Korora](https://github.com/kororaproject/kp-documentation/wiki/Upgrading-Korora)
