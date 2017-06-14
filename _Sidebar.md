@@ -18,5 +18,5 @@
    + [Using Engage](https://github.com/kororaproject/kp-documentation/wiki/Using-Engage)
 + [Tips and Tricks](https://github.com/kororaproject/kp-documentation/wiki/Tips-and-Tricks)
  + [Bootloader](https://github.com/kororaproject/kp-documentation/wiki/Bootloader)
-+ [Working with Archives](https://github.com/kororaproject/kp-documentation/wiki/Working-With-Archives)
+    + [Working with Archives](https://github.com/kororaproject/kp-documentation/wiki/Working-With-Archives)
 
