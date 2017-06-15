@@ -25,4 +25,5 @@
             + [LightDM Greeter Settings](https://github.com/kororaproject/kp-documentation/wiki/LightDM-Greeter-Settings)
             + [Screen Locking with Light Locker](https://github.com/kororaproject/kp-documentation/wiki/Screen-Locking-with-Light-Locker)
     + [Working with Archives](https://github.com/kororaproject/kp-documentation/wiki/Working-With-Archives)
++ [Desktop Specific](https://github.com/kororaproject/kp-documentation/wiki/Desktop-Specific)
 
