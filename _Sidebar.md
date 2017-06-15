@@ -26,4 +26,8 @@
             + [Screen Locking with Light Locker](https://github.com/kororaproject/kp-documentation/wiki/Screen-Locking-with-Light-Locker)
     + [Working with Archives](https://github.com/kororaproject/kp-documentation/wiki/Working-With-Archives)
 + [Desktop Specific](https://github.com/kororaproject/kp-documentation/wiki/Desktop-Specific)
+    + [Cinnamon](https://github.com/kororaproject/kp-documentation/wiki/Cinnamon)
+    + [KDE Plasma](https://github.com/kororaproject/kp-documentation/wiki/KDE-Plasma)
+    + [Mate](https://github.com/kororaproject/kp-documentation/wiki/Mate)
+    + [Xfce](https://github.com/kororaproject/kp-documentation/wiki/Xfce)
 
