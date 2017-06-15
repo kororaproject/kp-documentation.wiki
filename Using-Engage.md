@@ -10,7 +10,7 @@ There are 2 options for creating a new Engage item. The first is to ask a questi
 
 ## Asking a Question
 
-Before starting new item use the search facility to see if your question has already been answered. Many questions are asked more than once but why wait for someone to answer you if the issue has already been discussed. Also check the [documentation section](https://kororaproject.org/support/documentation) for any guides that may answer your question.
+Before starting new item use the search facility to see if your question has already been answered. Many questions are asked more than once but why wait for someone to answer you if the issue has already been discussed. Also check the [documentation section](https://github.com/kororaproject/kp-documentation/wiki) for any guides that may answer your question.
 
 If you do start a new item include all relevant information. This includes the version of Korora and the Desktop Environment you are using. If the problem concerns a hardware issue include the model of the hardware. Also mention any changes you have made to the system such as drivers installed. If you want to add output from a command or log and it is more than 10 lines please use a paste service such as [fpaste](https://github.com/kororaproject/kp-documentation/wiki/Fpaste). Fpaste is included in Korora, see `man fpaste` for details. See below for adding links to Engage. For adding a few lines of output see Text Boxes below.
 
