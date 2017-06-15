@@ -19,5 +19,10 @@
 + [Tips and Tricks](https://github.com/kororaproject/kp-documentation/wiki/Tips-and-Tricks)
     + [Bootloader](https://github.com/kororaproject/kp-documentation/wiki/Bootloader)
         + [GRUB 2 configuration and customisation](https://github.com/kororaproject/kp-documentation/wiki/GRUB-2-configuration-and-customisation)
+        + [LightDM](https://github.com/kororaproject/kp-documentation/wiki/Lightdm)
+            + [Autologin in LightDM](https://github.com/kororaproject/kp-documentation/wiki/Autologin_in_Lightdm)
+            + [Automatically Unlock the Keyring when Logging In](https://github.com/kororaproject/kp-documentation/wiki/Automatically Unlock_the_Keyring_when_Logging_In)
+            + [LightDM Greeter Settings](https://github.com/kororaproject/kp-documentation/wiki/Lightdm_Greeter_Settings)
+            + [Screen Locking with Light Locker](https://github.com/kororaproject/kp-documentation/wiki/Screen_Locking_with_Light_Locker)
     + [Working with Archives](https://github.com/kororaproject/kp-documentation/wiki/Working-With-Archives)
 
