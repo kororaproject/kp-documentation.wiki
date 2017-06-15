@@ -12,6 +12,14 @@ If this is done it may be better to move this wiki to that repo.
 This would also solve the image storage issue as covered in https://github.com/kororaproject/website/issues/56~~ Done  
 After some trial and error it was found that for images to appear on kp.org they need to use the full path with ?raw=true appended.  
 It may be necessary to create a Contribution Guidelines doc to simplify acceptance of contributions. One possible issue is image names which could be duplicated. Suggest names reflect the document they attach to.
+## Categorise Docs
+add folders to categorise 
+### Installation Etc. 
+covers getting, installing, upgrading and updating
+### Using and Tip
+cover using, Tip and Tricks, could get very large, 
+### Support and Development
+covers getting help and developing
 
 ## Sync to Site
 2 documents have been added that cover the most common needs to sync to the website.  
