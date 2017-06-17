@@ -26,11 +26,11 @@ _A username after the topic indicates they are currently working on that topic_.
         - etc.
 
      - GNOME
-       - Desktop Layout and Philosophy
-       - Opening / Searching for applications
-      - Managing your files
-      - Workspaces
-      - etc.
+        - Desktop Layout and Philosophy
+        - Opening / Searching for applications
+       - Managing your files
+       - Workspaces
+       - etc.
 
      - KDE Plasma
         - Desktop Layout and Philosophy
@@ -40,18 +40,18 @@ _A username after the topic indicates they are currently working on that topic_.
         - etc.
 
      - MATE
-      - Desktop Layout and Philosophy
-      - Opening / Searching for applications
-      - Managing your files
-      - Workspaces
-      - etc.
+       - Desktop Layout and Philosophy
+       - Opening / Searching for applications
+       - Managing your files
+       - Workspaces
+       - etc.
 
      - Xfce
-      - Desktop Layout and Philosophy
-      - Opening / Searching for applications
-      - Managing your files
-      - Workspaces
-      - etc.
+       - Desktop Layout and Philosophy
+       - Opening / Searching for applications
+       - Managing your files
+       - Workspaces
+       - etc.
 
  - Applications
    - Gimp
