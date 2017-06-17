@@ -18,39 +18,40 @@ _A username after the topic indicates they are currently working on that topic_.
   - How to use the desktop
 
      - Cinnamon
-         - Desktop Layout and Philosophy
-         - Opening / Searching for applications
-         - Managing your files
-         - Workspaces
-         - etc.
 
-    - GNOME
+        - Desktop Layout and Philosophy
+        - Opening / Searching for applications
+        - Managing your files
+        - Workspaces
+        - etc.
+
+     - GNOME
+       - Desktop Layout and Philosophy
+       - Opening / Searching for applications
+      - Managing your files
+      - Workspaces
+      - etc.
+
+     - KDE Plasma
+        - Desktop Layout and Philosophy
+        - Opening / Searching for applications
+        - Managing your files
+        - Workspaces
+        - etc.
+
+     - MATE
       - Desktop Layout and Philosophy
       - Opening / Searching for applications
-     - Managing your files
-     - Workspaces
-     - etc.
+      - Managing your files
+      - Workspaces
+      - etc.
 
-   - KDE Plasma
+     - Xfce
       - Desktop Layout and Philosophy
-     - Opening / Searching for applications
-     - Managing your files
-     - Workspaces
-     - etc.
-
-   - MATE
-     - Desktop Layout and Philosophy
-     - Opening / Searching for applications
-     - Managing your files
-     - Workspaces
-     - etc.
-
-   - Xfce
-     - Desktop Layout and Philosophy
-     - Opening / Searching for applications
-     - Managing your files
-     - Workspaces
-     - etc.
+      - Opening / Searching for applications
+      - Managing your files
+      - Workspaces
+      - etc.
 
  - Applications
    - Gimp
