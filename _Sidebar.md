@@ -4,7 +4,7 @@
     + [Creating Bootable Media](https://github.com/kororaproject/kp-documentation/wiki/Creating-Bootable-Media)
     + [Which Desktop for Your Korora](https://github.com/kororaproject/kp-documentation/wiki/Which-Desktop-for-Your-Korora)
     + [Installing Korora](https://github.com/kororaproject/kp-documentation/wiki/Installing-Korora)
-    + [Installing Korora - Video Guide](https://github.com/kororaproject/kp-documentation/wiki/Korora-Install-How-To)
+        + [Installing Korora - Video Guide](https://github.com/kororaproject/kp-documentation/wiki/Korora-Install-How-To)
 + [Using Korora](https://github.com/kororaproject/kp-documentation/wiki/Using-Korora)
     + [Updating Korora](https://github.com/kororaproject/kp-documentation/wiki/Updating-Korora)
       + [Keeping Current Package Versions](https://github.com/kororaproject/kp-documentation/wiki/Keeping-Current-Package-Versions)
