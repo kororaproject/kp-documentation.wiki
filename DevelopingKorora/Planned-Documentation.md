@@ -72,17 +72,20 @@ _A username after the topic indicates they are currently working on that topic_.
  - DNF History and Downgrade
 
 - Command line
+
 -  General
- - Setting up a printer - _ozjd_
- - Backups
-    - Deja Dup
-    - Back in Time
- - Configuring the Firewall
- - Man Pages
- - Hibernation
- - Virtualisation - _AdmiralAsshat_
-    - Boxes
-    - VirtManager - _AdmiralAsshat_
+    - Hardware
+        - Setting up a printer - *ozjd*
+        - Configuring A Wifi connection
+    - Backups
+        - Deja Dup
+        - Back in Time
+    - Configuring the Firewall
+    - Man Pages
+    - Hibernation
+    - Virtualisation - _AdmiralAsshat_
+        - Boxes
+        - VirtManager - _AdmiralAsshat_
 
 ### Canvas (when it comes along)
 ### Developing for Korora
