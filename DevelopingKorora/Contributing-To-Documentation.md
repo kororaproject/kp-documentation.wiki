@@ -13,6 +13,7 @@ We are especially interested in contributions that we can share with everyone. A
 We are also happy to accept improvements and updates to existing documents. Just contact us with the changes needed.
 
 ## Submitting Contributions
+
 There are [guidelines](https://github.com/kororaproject/kp-documentation/wiki/Contribution-Guidelines) for contributing via Github. While that is our preferred method please feel free to use whatever method works best for you.
 
 Korora documentation uses the same syntax for formatting as Engage. However you don't need to worry about the syntax or even poor language skills as our team members are happy to edit and format the contributions before posting them. We just need you to share your knowledge. Even if you don't think you know very much, if you can do something that isn't covered we need your contribution. Others can enhance it later if needed. Just contact us at **team@kororaproject.org** with your contributions and ideas.
