@@ -60,16 +60,16 @@ _A username after the topic indicates they are currently working on that topic_.
    - etc.
 
 - Adding and Removing Software
- - Introduction to repositories
- - Managing repositories, if need be (e.g., Spotify)
- - Managing software with repositories
- - Managing software without repositories?
+    - Introduction to repositories
+    - Managing repositories, if need be (e.g., Spotify)
+    - Managing software with repositories
+    - Managing software without repositories?
 
 - Updating the system
- - Updating on GNOME
- - Updating on KDE Plasma
- - Updating with Dnfdragora - _cWs_
- - DNF History and Downgrade
+    - Updating on GNOME
+    - Updating on KDE Plasma
+    - Updating with Dnfdragora - _cWs_
+    - DNF History and Downgrade
 
 - Command line
 
