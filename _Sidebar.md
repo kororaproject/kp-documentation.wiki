@@ -31,6 +31,7 @@
           + [Autologin in Xfce](https://github.com/kororaproject/kp-documentation/wiki/Autologin-In-Xfce)
           + [Updating Xfce](https://github.com/kororaproject/kp-documentation/wiki/Updating-Xfce)
           + [Xfce Panel Switch](https://github.com/kororaproject/kp-documentation/wiki/Xfce-Panel-Switch)
+            + [Xfce Shortcuts](https://github.com/kororaproject/kp-documentation/wiki/Xfce-Shortcuts)
           + [Xfce Terminal Dropdown Option](https://github.com/kororaproject/kp-documentation/wiki/Xfce-Terminal)
     + [General](https://github.com/kororaproject/kp-documentation/wiki/General)
         +  [Accessing A Text Console](https://github.com/kororaproject/kp-documentation/wiki/Accessing-Text-Console)
