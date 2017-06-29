@@ -35,6 +35,9 @@
           + [Xfce Terminal Dropdown Option](https://github.com/kororaproject/kp-documentation/wiki/Xfce-Terminal)
     + [General](https://github.com/kororaproject/kp-documentation/wiki/General)
         +  [Accessing A Text Console](https://github.com/kororaproject/kp-documentation/wiki/Accessing-Text-Console)
+        + [How to Back Up Your System](#https://github.com/kororaproject/kp-documentation/wiki/How-to-Backup-Your-System
+          + [Back In Time](#https://github.com/kororaproject/kp-documentation/wiki/Back-in-Time)
+          + [Deja Dup](#https://github.com/kororaproject/kp-documentation/wiki/Deja-Dup)
         + [Installing Google Chrome](https://github.com/kororaproject/kp-documentation/wiki/Installing-Google-Chrome)
         +  [Installing Oracle's Java](https://github.com/kororaproject/kp-documentation/wiki/Installing-Oracle-Java)
         + [Installing Other Desktops](https://github.com/kororaproject/kp-documentation/wiki/Installing-Other-Desktops)
