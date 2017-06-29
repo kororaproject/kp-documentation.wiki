@@ -36,7 +36,7 @@ Again, be aware that you may pull in a number of Qt libraries in the process.
 
 When Back in Time is first launched, you will be prompted to configure it for the first time.
 
-![backintime intro menu](img/BackInTime-Intro-Menu.png?raw=true "Back In Time Menu")
+![backintime intro menu](https://github.com/kororaproject/kp-documentation/blob/master/img/BackInTime-Intro-Menu.png?raw=true "Back In Time Menu")
 
 If you ever need to get back to this menu, you can select it under the **Snapshot -> Settings** option.
 
