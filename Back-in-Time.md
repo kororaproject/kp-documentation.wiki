@@ -55,7 +55,7 @@ No matter which option you use, you will need to make sure that the storage devi
 
 Select the "Include" tab to be brought to the Selection menu where you can decide which files or folders you wish to include in your backup.
 
-![backintime folders to include](../../img/BackInTime-Menu-Include.png?raw=true "Files or Folders to Include Menu")
+![backintime folders to include](https://github.com/kororaproject/kp-documentation/blob/master/img/BackInTime-Menu-Include.png?raw=true "Files or Folders to Include Menu")
 
 Click `Add File` if you wish to add an individual file to the backup list. Click `Add Folder` if you wish to add an entire folder/directory to the backup list.
 
@@ -64,7 +64,7 @@ Click `Add File` if you wish to add an individual file to the backup list. Click
 
 Select the "Exclude" tab to be brought to the selection menu where you can decide which files or folders you wish to exclude from your backup.
 
-![backintime folders to exclude](../../img/BackInTime-Menu-Exclude.png?raw=true "Files or Folders to Exclude Menu")
+![backintime folders to exclude](https://github.com/kororaproject/kp-documentation/blob/master/img/BackInTime-Menu-Exclude.png?raw=true "Files or Folders to Exclude Menu")
 
 The Exclude menu is pre-populated with several Recommended entries. These include areas that are either unimportant and not worth backing up (e.g. /tmp, Trash, etc) or that would be potentially dangerous to restore (e.g. /dev).
 
@@ -75,7 +75,7 @@ The Exclude menu is pre-populated with several Recommended entries. These includ
 
 Back in Time enables, by default, options to delete old backups after they have exceeded a certain size or age. To access this menu, click the `Auto-remove` tab.
 
-![backintime auto-remove](../../img/BackInTime-Menu-Auto-Remove.png?raw=true "Automatic Removal of Backups Menu")
+![backintime auto-remove](https://github.com/kororaproject/kp-documentation/blob/master/img/BackInTime-Menu-Auto-Remove.png?raw=true "Automatic Removal of Backups Menu")
 
 The default settings will remove any backups that are over ten years old when less than 1 GB of memory or less than 2% of the storage capacity is free. This setting is more for use in emergency situations when your hard-drive runs desperately low on space. You can also activate the "Smart remove" options below, which can be scheduled to automatically prune old backups after a certain amount of time.
 
@@ -113,7 +113,7 @@ Experiment with the options above and find a combination that works for you. Rem
 
 Once you have configured everything to your liking and you have successfully made a backup, you will be brought to the main menu to look at your Snapshots.
 
-![backintime snapshots](../../img/BackInTime-Snapshots.png?raw=true "Back In Time - Snapshots Menu")
+![backintime snapshots](https://github.com/kororaproject/kp-documentation/blob/master/img/BackInTime-Snapshots.png?raw=true "Back In Time - Snapshots Menu")
 
 Each Snapshot will be given a timestamp name based on when the snapshot occurred. If you would like to give a particular snapshot a more specific name (e.g. "Before Fedora 26 Upgrade"), you can highlight the snapshot you would like to modify, then select the menu option **Snapshot -> Snapshot Name** to give it a specific name. Named Snapshots are considered special and will usually be skipped by the automatic removal utility.
 
@@ -124,7 +124,7 @@ When viewing a snapshot, you can examine the files contained within that backup.
 
 If you have found a file or files that you would like to restore from the backup snapshot, highlight the file within that snapshot and click "Restore". This will restore the file from the snapshot to its original location. If you would like to restore the file to a different location so that it won't overwrite what is currently in the original location, select "Restore to...".
 
-![backintime restore](../../img/BackInTime-Restore.png?raw=true "Restoring a File or Folder")
+![backintime restore](https://github.com/kororaproject/kp-documentation/blob/master/img/BackInTime-Restore.png?raw=true "Restoring a File or Folder")
 
 <a name="summary"></a>
 ## Summary
