@@ -126,12 +126,12 @@ Korora aims to include a prepackaged backup application into the distro, regardl
 <a name="deja-dup"></a>
 ### Déjà Dup
 
-Déjà Dup is a GNOME-based frontend for the `duplicity` app, designed for quick and easy backups. You can read our page on [Déjà Dup](Deja-Dup.md) for more information.
+Déjà Dup is a GNOME-based frontend for the `duplicity` app, designed for quick and easy backups. You can read our page on [Déjà Dup](https://github.com/kororaproject/kp-documentation/wiki/Deja-Dup) for more information.
 
 <a name="back-in-time"></a>
 ### Back in Time
 
-Back in Time is a Qt-based graphical backup application for KDE (although it can be installed on GNOME as well). You can read our page on [Back in Time](Back-In-Time.md) for more information.
+Back in Time is a Qt-based graphical backup application for KDE (although it can be installed on GNOME as well). You can read our page on [Back in Time](https://github.com/kororaproject/kp-documentation/wiki/Back-in-Time) for more information.
 
 <a name="third-party-or-diy-solution"></a>
 ### Third-party or DIY Solution
