@@ -46,7 +46,7 @@
         + [QT Theming On GTK Desktops](https://github.com/kororaproject/kp-documentation/wiki/Qt-Theming)
         + [Solving Audio Issues](https://github.com/kororaproject/kp-documentation/wiki/Solving-Audio-Issues)
         + [Sudo](https://github.com/kororaproject/kp-documentation/wiki/Sudo)
-    + [Working with Archives](https://github.com/kororaproject/kp-documentation/wiki/Working-With-Archives)
+        + [Working with Archives](https://github.com/kororaproject/kp-documentation/wiki/Working-With-Archives)
 + [Getting help with Korora](https://github.com/kororaproject/kp-documentation/wiki/Getting-Help-With-Korora)
    + [Fpaste](https://github.com/kororaproject/kp-documentation/wiki/Fpaste)
    + [Troubleshooting Tips](https://github.com/kororaproject/kp-documentation/wiki/Troubleshooting-Tips)
