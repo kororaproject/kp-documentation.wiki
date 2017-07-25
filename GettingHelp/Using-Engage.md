@@ -38,8 +38,8 @@ There is a link to the Engage Syntax in the introduction on the Engage page. The
 
 While there are a number of ways to add a link, simple links can be made by enclosing the url in greater than and less than symbols. E.g.
 
-```
-
+``` bash
+<https://kororaproject.org/support/documentation>
 ```
 
 <a name="text-boxes"></a>
