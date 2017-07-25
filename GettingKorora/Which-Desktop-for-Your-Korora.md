@@ -1,3 +1,15 @@
+**Table of Contents**  
+
+- [Applications](#applications)
+- [Xfce](#xfce)
+- [MATE](#mate)
+- [Cinnamon](#cinnamon)
+- [KDE Plasma](#kde-plasma)
+- [GNOME](#gnome)
+- [Summary](#summary)
+
+
+
 So you finally decided that Korora is the distro for you. However, you are now faced with a daunting task of which flavor or desktop environment (DE) to use. Korora currently offers the following: 
 - XFCE 
 - MATE 
