@@ -48,6 +48,7 @@ While there are a number of ways to add a link, simple links can be made by encl
 When posting small test outputs please use text boxes. Text in text boxes will be properly formatted and easier to read. Note for large amounts of text use a paste service such as [fpaste](https://github.com/kororaproject/kp-documentation/wiki/Fpaste). To create a text box open and close it with 3 x backticks, E.g.
 
 ````
-```paste your text here
+```
+paste your text here
 ```
 ````
