@@ -8,6 +8,8 @@ _A username after the topic indicates they are currently working on that topic_.
 
 ### Getting Korora
 
+- Creating Bootable Media - needs updating
+- Installing Korora - needs updating and completing
 - Version Timetable
 - Supported Versions
 
