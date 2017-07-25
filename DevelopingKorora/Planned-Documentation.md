@@ -2,7 +2,7 @@
 
 The following are suggested topics to be added to the documentation section. These are only suggestions and shouldn't be considered a limiting factor for submissions. Any topic connected with using Korora may be suitable for inclusion.
 
-Any submissions are gratefully accepted, see [here ](https://github.com/kororaproject/kp-documentation/wiki/Contribution-Guidelines)for information on how to contribute.
+Any submissions are gratefully accepted, see [here ](https://github.com/kororaproject/kp-documentation/wiki/Contributing-To-Documentation)for information on how to contribute.
 
 _A username after the topic indicates they are currently working on that topic_. Please create a Pull request for any alterations or email **team@kororaproject.org** .
 
