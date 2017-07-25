@@ -20,11 +20,11 @@ Because of KDE's significant differences, we cannot list many packages on this p
 <a name="gtk-based-desktops"></a>
 ## GTK-based desktops
 
-- [GNOME](../DesktopSpecific/GNOME-Tour-of-Software.md)
-- [Cinnamon](../DesktopSpecific/Cinnamon-Tour-of-Software.md)
-- [MATE](../DesktopSpecific/MATE-Tour-of-Software.md)
-- [Xfce](../DesktopSpecific/Xfce-Tour-of-Software.md)
+- [GNOME](https://github.com/kororaproject/kp-documentation/wiki/Tour-of-Gnome-Software)
+- [Cinnamon](https://github.com/kororaproject/kp-documentation/wiki/Tour-of-Cinnamon-Software)
+- [MATE](https://github.com/kororaproject/kp-documentation/wiki/Tour-of-MATE-Software)
+- [Xfce](https://github.com/kororaproject/kp-documentation/wiki/Tour-of-Xfce-Software)
 
 <a name="qt-based-desktops"></a>
 ## Qt-based desktops
-- [KDE Plasma](../DesktopSpecific/KDE-Tour-of-Software.md)
+- [KDE Plasma](https://github.com/kororaproject/kp-documentation/wiki/Tour-of-KDE-Plasma-Software)
