@@ -28,7 +28,7 @@
           + [Tour of Gnome Software](https://github.com/kororaproject/kp-documentation/wiki/Tour-of-Gnome-Software)
         + [KDE Plasma](https://github.com/kororaproject/kp-documentation/wiki/KDE-Plasma)
           + [Autologin in KDE Plasma](https://github.com/kororaproject/kp-documentation/wiki/Autologin-In-KDE-Plasma)
-          + [Tour of KDE Plasma Software](https://github.com/kororaproject/kp-documentation/wiki/Tour-of-KDE-Software)
+          + [Tour of KDE Plasma Software](https://github.com/kororaproject/kp-documentation/wiki/Tour-of-KDE-Plasma-Software)
         + [Mate](https://github.com/kororaproject/kp-documentation/wiki/Mate)
           + [Autologin in Mate](https://github.com/kororaproject/kp-documentation/wiki/Autologin-In-Mate)
           + [Tour of MATE Software](https://github.com/kororaproject/kp-documentation/wiki/Tour-of-MATE-Software)
