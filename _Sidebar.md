@@ -31,6 +31,7 @@
           + [Tour of KDE Plasma Software](https://github.com/kororaproject/kp-documentation/wiki/Tour-of-KDE-Plasma-Software)
         + [Mate](https://github.com/kororaproject/kp-documentation/wiki/Mate)
           + [Autologin in Mate](https://github.com/kororaproject/kp-documentation/wiki/Autologin-In-Mate)
+          + [Keyboard Shortcuts](https://github.com/kororaproject/kp-documentation/wiki/Mate-Shortcuts)
           + [Tour of MATE Software](https://github.com/kororaproject/kp-documentation/wiki/Tour-of-MATE-Software)
         + [Xfce](https://github.com/kororaproject/kp-documentation/wiki/Xfce)
           + [Autologin in Xfce](https://github.com/kororaproject/kp-documentation/wiki/Autologin-In-Xfce)
