@@ -39,7 +39,7 @@ We will be discussing the shortcuts as they exist on a freshly-installed instanc
 
 **Menu -> System -> Preferences -> Hardware -> Keyboard Shortcuts**
 
-![keyboard-shortcuts](https://github.com/kororaproject/kp-documentation/blob/master/img/mate-shortcuts.png "Shortcuts window") 
+![keyboard-shortcuts](https://github.com/kororaproject/kp-documentation/blob/master/img/Mate-Shortcuts.png "Shortcuts window") 
 
 ## Emergency Shortcuts <a name="emergency"></a>
 
