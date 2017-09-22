@@ -1,4 +1,6 @@
-# Upgrading Korora
+**Table of Contents**
+- [Upgrading to the Latest Release](#release)
+- [Optional: Upgrade the Rescue Kernel](#rescue)
 
 Korora uses Fedora's tools, so upgrading is easy! Here we'll will show you how to upgrade from one release to a new one.
 
@@ -12,6 +14,7 @@ Korora uses Fedora's tools, so upgrading is easy! Here we'll will show you how t
 
 > There are a few [known issues](https://github.com/kororaproject/kp-documentation/wiki/Upgrading-Known-Issues) that should be reviewed before proceeding.
 
+<a name="release"></a>
 ## Upgrading to the latest release
 
 The upgrade is performed with the help of a plugin to the system's package manager, dnf (previously there was a dedicated tool called FedUp).
@@ -57,6 +60,7 @@ Finally, your system should reboot into the freshly upgraded system.
 
 You're now ready to enjoy your upgraded system.
 
+<a name="rescue"></a>
 ## Optional: Upgrade the Rescue Kernel
 
 > This should be left until the upgraded system is tested and works reliably.
